@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Agent Skills for Claude Code",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -44,6 +44,15 @@
       "strict": false,
       "skills": [
         "./skills/work-report"
+      ]
+    },
+    {
+      "name": "pr-writing",
+      "description": "Pull request titles and descriptions in one house style: Area: outcome headlines, problem-first descriptions, and a three-line demo card",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/writing-prs"
       ]
     }
   ]
