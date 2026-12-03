@@ -9,6 +9,7 @@
 | [`mock`](skills/mock) | Build throwaway HTML mocks that answer one design question before anything is built: 2-3 genuinely different variants to flip between, or a clickable demo of a flow or state model. Uses the product's real tokens, screenshots every variant at several widths, and records what was decided. |
 | [`notion-page-design`](skills/notion-page-design) | Design readable Notion pages with native callouts, date mentions, tables, Mermaid diagrams, and collapsible detail. Uses blue page icons for DragPath and avoids redundant parent backlinks. |
 | [`work-report`](skills/work-report) | Turn a range of merged PRs into a visual report: every thing shipped numbered, real before/after screenshots for UI changes, before/after diagrams for architecture changes, and a "why it's better" box backed by numbers from the PRs. Published as an Artifact or one self-contained HTML file. |
+| [`writing-prs`](skills/writing-prs) | Write pull request titles and descriptions in one house style: an `Area: outcome` title with no `feat:` prefix, a description that opens with the problem in plain words and says how the change was checked, and a three-line demo card for showing it to someone in under a minute. |
 
 ## Install
 
@@ -71,6 +72,14 @@ It ships with scripts for every mechanical step: gathering the PR range, scaffol
 capturing and compressing screenshots, validating the finished report, and producing a single-file
 version when there's no Artifact tool. [`assets/example`](skills/work-report/assets/example) is a
 complete report for a fictional product.
+
+## About `writing-prs`
+
+Agent-written PRs tend to describe the diff: which files moved, which functions were added. The reader wanted to know what was broken and whether it's fixed. The skill sets one style that holds in every repo, whatever earlier PRs look like:
+
+- **Title as an outcome.** `Area: what's different for the user`, no conventional-commit prefix, with before/after examples.
+- **Problem, Fix, Checked.** The problem in plain words with no file names, why the fix solves it, and the evidence, including what wasn't checked.
+- **A demo card.** One sentence to say out loud, the one thing that proves it (a screenshot pair, a before → after number, a small diagram), and who it helped. Screenshots go straight into the PR with `gh --attach`.
 
 ## License
 
